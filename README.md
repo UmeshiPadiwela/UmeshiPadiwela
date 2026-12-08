@@ -1,13 +1,12 @@
-
-<div align="center">
+ <div align="center">
 
 # Hi, I'm Umeshi! 👋
 
 ### HNDIT Student | Aspiring Software Developer 🇱🇰
 
-*Passionate about technology, software development and creating useful digital solutions.*
+*Learning, building, and growing through software development.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+Java+%26+Web+Development;Building+Real+World+Projects;Always+Learning+Something+New!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+Java+and+Web+Development;Building+Practical+Projects;Always+Learning+Something+New!" />
 
 <img src="https://komarev.com/ghpvc/?username=UmeshiPadiwela&style=for-the-badge&color=C084FC&label=PROFILE+VIEWS" />
 
@@ -20,14 +19,14 @@
 Hello! I'm **Umeshi**, an HNDIT student at SLIATE, Sri Lanka.
 
 - 🎓 Studying Higher National Diploma in Information Technology.
-- 💻 Interested in software and web development.
+- 💻 Interested in software and web application development.
 - ☕ Learning Java and Object-Oriented Programming.
-- 🌐 Exploring modern web technologies.
-- 🗄️ Working with MySQL and database management.
-- 🚀 Building practical projects to improve my skills.
-- 🌱 Always curious to learn new technologies.
+- 🌐 Exploring HTML, CSS, JavaScript and modern web technologies.
+- 🗄️ Learning database design and MySQL.
+- 🚀 Developing academic and personal projects.
+- 🌱 Improving my programming and problem-solving skills every day.
 
-**My Goal:** To become a skilled software developer and create meaningful digital solutions.
+**My Goal:** To become a professional software developer and build useful solutions to real-world problems.
 
 ---
 
@@ -40,39 +39,40 @@ Hello! I'm **Umeshi**, an HNDIT student at SLIATE, Sri Lanka.
 
 ### Web Development
 <p>
-<img src="https://skillicons.dev/icons?i=html,css" />
+<img src="https://skillicons.dev/icons?i=html,css,nextjs" />
 </p>
 
-### Database
+### Database & Backend
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,firebase" />
 </p>
 
-### Tools & Technologies
+### Tools
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,netbeans" />
 </p>
 
 ---
 
 ## 🚀 My Projects
 
-| Project | Description | Technology |
+| Project | Description | Technologies |
 |---|---|---|
-| Hostel Management System | Hostel administration and student management | Java, MySQL |
-| Attendance Group Project | Student attendance management | C# |
-| Delivery Management System | Delivery management application | See repository |
+| **Student Grade Calculator** | Calculates final marks, grades and student performance. | Java |
+| **Hostel Management System** | Manages hostel students, room allocations, attendance and reports. | Java, MySQL |
+| **StudyPilot** | A planned study assistance platform for university and higher education students. | Next.js, Firebase |
+| **Delivery Management System** | Delivery management application developed as a learning project. | C# |
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Java and OOP concepts.
-- JavaScript and responsive web design.
-- Next.js and Firebase.
-- Database design and management.
-- Git and GitHub.
-- Software development practices.
+- Advanced Java and Object-Oriented Programming.
+- JavaScript and web development.
+- Next.js and React.
+- Firebase and database integration.
+- Git and GitHub version control.
+- Software engineering and application development.
 
 ---
 
@@ -92,10 +92,11 @@ Hello! I'm **Umeshi**, an HNDIT student at SLIATE, Sri Lanka.
 
 ## 🎯 My Goals
 
-- Strengthen my programming skills.
-- Build more real-world applications.
+- Strengthen my programming fundamentals.
+- Develop more real-world applications.
 - Improve my problem-solving abilities.
-- Learn modern development frameworks.
+- Explore modern web development technologies.
+- Build a strong GitHub portfolio.
 - Contribute to open-source projects.
 - Become a professional software developer.
 
