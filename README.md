@@ -60,7 +60,6 @@ Hello! I'm **Umeshi**, an HNDIT student at SLIATE, Sri Lanka.
 |---|---|---|
 | **Student Grade Calculator** | Calculates final marks, grades and student performance. | Java |
 | **Hostel Management System** | Manages hostel students, room allocations, attendance and reports. | Java, MySQL |
-| **StudyPilot** | A planned study assistance platform for university and higher education students. | Next.js, Firebase |
 | **Delivery Management System** | Delivery management application developed as a learning project. | C# |
 
 ---
