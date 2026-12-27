@@ -58,7 +58,8 @@ Hello! I'm **Umeshi**, an HNDIT student at SLIATE, Sri Lanka.
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Student Grade Calculator** | Calculates final marks, grades and student performance. | Java |
+| [**Student Grade Calculator**](https://github.com/UmeshiPadiwela/student-grade-calculator) | Calculates final marks, grades and student performance. | Java |
+| [**Electricity Bill Calculator**](https://github.com/UmeshiPadiwela/electricity-bill-calculator) | Calculates electricity bills using progressive unit rates, fixed charges and input validation. | Java |
 | **Hostel Management System** | Manages hostel students, room allocations, attendance and reports. | Java, MySQL |
 | **Delivery Management System** | Delivery management application developed as a learning project. | C# |
 
